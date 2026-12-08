@@ -2865,7 +2865,7 @@
         {
          "name":"mapImage",
          "type":"string",
-         "value":"winter-office.png"
+         "value":"winter-office.webp"
         }, 
         {
          "name":"mapName",
